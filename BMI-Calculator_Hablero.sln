@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BMI-Calculator_Hablero", "BMI-Calculator_Hablero.csproj", "{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC9D048E-8CBE-4ADA-B42E-5A7792360FE9}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB67C515-8452-4434-B9A7-06A8C4BAA9DF}
+	EndGlobalSection
+EndGlobal
